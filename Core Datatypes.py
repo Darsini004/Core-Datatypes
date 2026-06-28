@@ -138,6 +138,7 @@ print(l)
 '''
 
 #palindrome
+'''
 n=int(input("Enter the value:"))
 reverse=0
 temp=0
@@ -150,3 +151,166 @@ if reverse==n:
     print("palindrom")
 else:
     print("not palindrome")
+''''
+
+#Rotate The List
+'''
+l=[]
+n=int(input("Enter the length of the string:"))
+for i in range(n):
+    elements=input("Enter the Elements:")
+    l.append(elements)
+l=l[-1:]+l[:-1]
+print(l)
+'''
+
+#common elements
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+print(l)
+m=[]
+n=int(input("Enter the len:"))
+for j in range(n):
+    elements=int(input("Enter the list:"))
+    m.append(elements)
+print(m)
+common=[]
+for k in l:
+    for a in m:
+        if k==m and k not in common:
+            common.append(k)
+print("common element:",k)
+'''
+
+# Merge Two Lists
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+m=[]
+n=int(input("Enter the len:"))
+for j in range(n):
+    elements=int(input("Enter the list:"))
+    m.append(elements)
+l.extend(m)
+print(l)
+'''
+
+#count of even and odd
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+even=0
+odd=0
+for num in l:
+    if num % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print("Even count:",even)
+print("odd count:",odd)
+'''
+
+#sum and average
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+total=0
+for i in l:
+    total=total+i
+average=total/n
+print("sum:",total)
+print("Avg:",average)
+'''
+
+#sort a element
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+for i in range(n):
+    for j in range(i+1,n):
+        if l[i]>l[j]:
+            temp=l[i]
+            l[i]=l[j]
+            l[j]=temp
+print("Sort Element:",l)
+'''
+
+#list to tuple
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+print(l)
+t=tuple(l)
+print(t)
+'''
+
+#count occurence of tuple
+'''
+l=[]
+n=int(input("Enter the len:"))
+for i in range(n):
+    elements=int(input("Enter the list:"))
+    l.append(elements)
+t=tuple(l)
+print("tuple:",t)
+x=int(input("Enter the tuple:"))
+count = t.count(x)
+print("Occurrence of", x, "is", count)
+
+'''
+
+#Maximum and Minimum in Tuple
+'''
+t = (10, 25, 5, 40, 15)
+maximum = t[0]
+minimum = t[0]
+for i in t:
+    if i > maximum:
+        maximum = i
+    if i < minimum:
+        minimum = i
+print("Maximum:", maximum)
+print("Minimum:", minimum)
+'''
+
+#tuple comparision
+'''
+t1 = (10, 20, 30)
+t2 = (10, 20, 40)
+if t1 == t2:
+    print("Both tuples are equal")
+else:
+    print("Both tuples are not equal")
+'''
+
+#concatenation of tuple
+'''
+t1 = (10, 20, 30)
+t2 = (40, 50, 60)
+l = []
+for i in t1:
+    l.append(i)
+for i in t2:
+    l.append(i)
+t3 = tuple(l)
+print("Concatenated Tuple:", t3)
+'''
